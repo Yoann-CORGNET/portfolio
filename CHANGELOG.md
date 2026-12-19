@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.15.0](https://github.com/Yoann-CORGNET/portfolio/compare/v0.14.0...v0.15.0) (2026-12-19)
+
+
+### Features
+
+* **cv:** center the header with a larger name and smaller contact line, drop the photo from the French CV ([0152c2c](https://github.com/Yoann-CORGNET/portfolio/commit/0152c2c259a3c857693044b8473183ccaee686f3))
+* **cv:** recenter the CV header and drop the photo ([c9924f0](https://github.com/Yoann-CORGNET/portfolio/commit/c9924f01a9f329c62fa1c83d573fe2605126d190))
+
 ## [0.14.0](https://github.com/Yoann-CORGNET/portfolio/compare/v0.13.1...v0.14.0) (2026-11-25)
 
 
