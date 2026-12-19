@@ -37,7 +37,7 @@
 %other packages for formatting
 \RequirePackage{color}
 \RequirePackage{graphicx}
-% photo hors de public/ : ../images/ si on compile depuis public/, images/ depuis la racine du repo
+% logos hors de public/ : ../images/ si on compile depuis public/, images/ depuis la racine du repo
 \graphicspath{{../images/}{images/}}
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage[scale=0.9]{geometry}
@@ -129,19 +129,17 @@
 %	TITLE
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}{0.15\textwidth} % Zone d'image
-    \includegraphics[width=\textwidth]{tronche.jpg} % Remplace 'tronche.jpg' par ton image
-\end{minipage} \hfill
-\begin{minipage}{0.83\textwidth} % Zone de texte (nom, contact, etc.)
-    \Huge{Yoann CORGNET} \\[3pt]
-    \large{Étudiant ingénieur en Software Engineering} \\
-    \large{À la recherche d'un stage de fin d'études de 6 mois (mai - novembre 2027)} \\
-    \large{Postes visés : Ingénieur Logiciel ou Forward Deployed Engineer} \\[3pt]
+{\centering
+    {\fontsize{30}{34}\selectfont Yoann CORGNET} \\[8pt]
+    {\large Étudiant ingénieur en Software Engineering} \\[2pt]
+    À la recherche d'un stage de fin d'études de 6 mois (mai - novembre 2027) \\
+    Postes visés : Ingénieur Logiciel ou Forward Deployed Engineer \\[6pt]
+    {\small % coordonnées en plus petit, sur une ligne
     \href{https://www.linkedin.com/in/yoann-corgnet/}{\raisebox{-0.05\height}\faLinkedin\ linkedin.com/in/yoann-corgnet} \ $|$ \
-    \href{https://github.com/Yoann-CORGNET}{\raisebox{-0.05\height}\faGithub\ github.com/Yoann-CORGNET} \\
+    \href{https://github.com/Yoann-CORGNET}{\raisebox{-0.05\height}\faGithub\ github.com/Yoann-CORGNET} \ $|$ \
     \href{mailto:yoann.corgnet.04@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ yoann.corgnet.04@gmail.com} \ $|$ \
-    \href{tel:+33768229430}{\raisebox{-0.05\height}\faMobile \ +33.7.68.22.94.30}
-\end{minipage}
+    \href{tel:+33768229430}{\raisebox{-0.05\height}\faMobile \ +33.7.68.22.94.30}}
+\par}
 
 
 %----------------------------------------------------------------------------------------
